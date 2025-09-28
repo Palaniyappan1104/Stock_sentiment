@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stock Sentiment Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Stock Sentiment Analyzer</h1>
+        <div class="input-section">
+            <textarea id="companyInput" placeholder="Enter company names (comma-separated, e.g., Apple, Microsoft)"></textarea>
+            <button id="analyzeBtn">Analyze</button>
+        </div>
+        
+        <div id="loadingSpinner" class="spinner" style="display:none;">
+            <div class="double-bounce1"></div>
+            <div class="double-bounce2"></div>
+            Loading...
+        </div>
+
+        <div id="results">
+            <!-- Results will be displayed here -->
+        </div>
+    </div>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/wordcloud2.js@2.1.0/dist/wordcloud2.min.js"></script>
+</body>
+</html>

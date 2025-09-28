@@ -1,0 +1,15 @@
+newsapi-python
+beautifulsoup4
+requests
+gcsfs
+newspaper3k
+lxml
+textblob
+yfinance
+streamlit
+Flask
+Flask-Cors
+Flask-Caching
+vaderSentiment
+spacy
+plotly
